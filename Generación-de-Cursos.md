@@ -1,4 +1,5 @@
-Una vez creado un [Programa](https://github.com/ExponentialEducation/bedu_lms/wiki/Generaci%C3%B3n-de-Programa), aprenderemos a crear un **Curso**, que se compone de distintas unidades como:
+Una vez creado un [Programa](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Programa), aprenderemos a crear un **Curso**, que se compone de distintas unidades como:
+
 - **Tracks**
 - **Track Associations**
 - **Track Sessions**
@@ -18,13 +19,14 @@ En ésta sección aprenderemos a crear lo enlistado para poder armar un **Curso*
 ## OTHER OPTIONS
 
 4. En ésta sección nuestro **Curso** se relacionará con el **Programa** que hayamos creado.
+
 - Seleccione la casilla que dice **Active** para que el curso este activo para la aplicación
 - En **Program** de click en la lupa para ver a qué **Programa** pertence el **Curso** que se está creando [![Select_course_Bedu_LMS.png](https://s33.postimg.cc/68evts2nj/Select_course_Bedu_LMS.png)](https://postimg.cc/image/wthepc50r/)
-- En **Position** aigne el número de posisión que corresponda (Team Bedu recomienda llevar un órden seriado *e.j. 1,2,3, etc.*)
+- En **Position** aigne el número de posisión que corresponda (Team Bedu recomienda llevar un órden seriado _e.j. 1,2,3, etc._)
 
 ## TRACK ASSOCIATIONS
 
-5. Para asociar los **Tracks** a nuestro **Curso**, lo primero que tenemos que hacer es tener contenidos que asociar. Para esto primero tenemos que empezar por crear un **Track** con sus sesiones **(Track Sessions)** 
+5. Para asociar los **Tracks** a nuestro **Curso**, lo primero que tenemos que hacer es tener contenidos que asociar. Para esto primero tenemos que empezar por crear un **Track** con sus sesiones **(Track Sessions)**
 
 - De click en la lupa para empezar:
 
@@ -46,8 +48,9 @@ En ésta sección aprenderemos a crear lo enlistado para poder armar un **Curso*
 [![Add_track_track_associations_Bedu_LMS.png](https://s33.postimg.cc/5oiotgu6n/Add_track_track_associations_Bedu_LMS.png)](https://postimg.cc/image/5oiotgu6j/)
 
 El código que se ve en el recuadro rojo es la nomenclatura del **TRACK SESSIONS**, a qué **Programa** pertenece, número de módulo y número de clase:
-  - FSJS: Full Stack Javascript
-  - T01: Track 01 (Módulo)
-  - S01: Session 01 (Clase)
+
+- FSJS: Full Stack Javascript
+- T01: Track 01 (Módulo)
+- S01: Session 01 (Clase)
 
 **Siempre que termine de editar una sección se recomienda dar click en** [![Guardar_y_continuar_Bedu_LMS.png](https://s33.postimg.cc/ar5pr3mrj/Guardar_y_continuar_Bedu_LMS.png)](https://postimg.cc/image/xsmawumez/)
