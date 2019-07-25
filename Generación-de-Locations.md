@@ -11,6 +11,9 @@ Ahora agregamos la información name, Lat, Lng, address1 y address2.
 
 [![Captura-de-pantalla-de-2019-06-11-17-16-57.png](https://i.postimg.cc/xCxcgWwJ/Captura-de-pantalla-de-2019-06-11-17-16-57.png)](https://postimg.cc/FdSrHnsN)
 
+
+El campo name sera usado para desplegar el nombre del lugar en cuestión
+
 El campo address1 es para albergar la calle, numero exterior y numero interior.
 
 El campo address2 es para albergar colonia, codigo postal, ciudad y delegación/municipio.
