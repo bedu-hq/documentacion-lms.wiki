@@ -11,6 +11,10 @@ Ahora agregamos la información name, Lat, Lng, address1 y address2.
 
 [![Captura-de-pantalla-de-2019-06-11-17-16-57.png](https://i.postimg.cc/xCxcgWwJ/Captura-de-pantalla-de-2019-06-11-17-16-57.png)](https://postimg.cc/FdSrHnsN)
 
+El campo address1 es para albergar la calle, numero exterior y numero interior.
+
+El campo address2 es para albergar colonia, codigo postal, ciudad y delegación/municipio.
+
 [![Captura-de-pantalla-de-2019-06-11-17-27-40.png](https://i.postimg.cc/Gh2GGjsS/Captura-de-pantalla-de-2019-06-11-17-27-40.png)](https://postimg.cc/6Tk8Nncd)
 
 Podremos obtener los datos Lng y Lat de una url de google maps como la siguiente.
