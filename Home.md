@@ -8,4 +8,5 @@
 4. [Generación de Locaciones](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Locations)
 5. [Generación de Programa](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Programa)
 6. [Generación de Cursos](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Cursos)
-7. [Generación de Session Parts](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Session-Parts)
+7. [Generación de Tracks](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-tracks)
+8. [Generación de Session Parts](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Session-Parts)
