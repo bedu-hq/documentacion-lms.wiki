@@ -1,6 +1,8 @@
 Una vez creados los [**Usuarios**](https://github.com/ExponentialEducation/documentacion-lms/wiki/Generaci%C3%B3n-de-Usuarios) podremos suscribirlos a los **Programas**, pero primero debemos seguir una serie de paso para lograr esto.
 
-1. Debemos crear una **Generación**. En la barra lateral de navegación encontrará el bloque que dice **SUBSCRIPTIONS**, de click en **Generations**. Dentro de esta sección encontraras una interfaz similar cuando creamos un **Usuario**. Da click en[![Captura-de-pantalla-de-2019-11-14-11-08-52.png](https://i.postimg.cc/v8PfGXnW/Captura-de-pantalla-de-2019-11-14-11-08-52.png)](https://postimg.cc/6Tvy0rY3)
+1. Debemos crear una **Generación**. En la barra lateral de navegación encontrará el bloque que dice **SUBSCRIPTIONS**, de click en **Generations**. Dentro de esta sección encontraras una interfaz similar cuando creamos un **Usuario**. Da click en
+
+[![Captura-de-pantalla-de-2019-11-14-11-08-52.png](https://i.postimg.cc/v8PfGXnW/Captura-de-pantalla-de-2019-11-14-11-08-52.png)](https://postimg.cc/6Tvy0rY3)
 
 > Una vez que ya hayas ingresado tu vista será la siguiente.
 
@@ -36,9 +38,13 @@ Ahora da click en añadir generación
 ```prolog
 Precaución:
 ```
-```fix
-Es importante que si quieres contar con calendario dentro de la generación lo des de alta al momento de dar de crear la generación, ya que actualmente no puedes crear schedules y que sean asignados a la generación.
+```markdown
+Es importante que si quieres contar con calendario dentro de la 
+generación lo des de alta al momento de crear la 
+generación, ya que actualmente no puedes crear schedules y que 
+sean asignados a la generación.
 ```
+
 Ya dentro de la pestaña de **SCHEDULES**, nuestra vista sera la siguiente: 
 
 [![Captura-de-pantalla-de-2019-11-14-11-56-39.png](https://i.postimg.cc/yxWvBymn/Captura-de-pantalla-de-2019-11-14-11-56-39.png)](https://postimg.cc/V0QjWMHb)
